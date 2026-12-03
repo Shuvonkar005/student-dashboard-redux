@@ -46,23 +46,3 @@ src/
 ├── App.jsx
 └── main.jsx
 ```
-
-## Screenshots
-
-### Dashboard
-![Dashboard](screenshots/home.png)
-
-### Add / Edit Student
-![Add or Edit](screenshots/add-edit.png)
-
-### Search and Filter
-![Search and Filter](screenshots/search-filter.png)
-
-### Loading State
-![Loading](screenshots/loading.png)
-
-### Error State
-![Error](screenshots/error.png)
-
-### Redux DevTools
-![Redux DevTools](screenshots/devtools.png)
